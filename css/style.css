@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+body{
+    background-color:aqua;
+    width: 100%;
+    height: 100vh;
+    padding: 0 5%;
+}
+header{
+    border-radius: 10px;
+    height: 10%;
+    justify-content: space-between;
+    display: flex;
+    width: 100%;
+    justify-items: center;
+    flex-direction:row ;
+}
+main{
+    border-radius: 30px;
+    height: 20%;
+    background-color:darkkhaki;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content:center ;
+    align-items:center ;
+}
+main h1{
+    font-weight: 400;
+    }
+main p{
+    font-size: 12px;
+    opacity: 0.5;
+}
+main button{
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding: 5px 10px;
+    width: 15%;
+    border:none;
+    margi: 10px;
+    color :black;
+    font-weight:600;
+    
+}
+main button:hover{
+    background-color: transparent;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+}
+.container-image{
+    border-radius:;
+    position: relative;
+    background-color: aquamarine;
+    height:65%;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+.start-header{
+    gap: 30px;
+    display:flex;
+}
+.start-header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 20px
+}
+.end-header{
+    display: flex;
+    height: 100;
+}
+.start-header .logo span{
+    color:red;
+}
+.start-header nav ul li a{
+    text-decoration: none;
+    opacity: 0.5;
+}
+.start-header nav ul li a:hover{
+    color:aqua;
+    opacity: 1;
+}
+.end-head form input{
+    right: 10%;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+    padding: 3px 20px;
+    outline: none;
+    color: aqua;
+    background-color: aqua;
+}
+.end-head form input::placeholder{
+    font-size: 12px;
+}
+.end-header a{
+    text-decoration:none;
+    font-size: 9px;
+}
